@@ -1,0 +1,1 @@
+# resumo-lab-dio-azure-essentials
